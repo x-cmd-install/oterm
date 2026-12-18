@@ -37,7 +37,7 @@ Total: **12,286** lines of code across **105** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,451 · **Forks**: 142 · **Open issues**: 159 · **Contributors**: 25
+- **Stars**: 2,450 · **Forks**: 142 · **Open issues**: 159 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **12,286** lines of code across **105** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 1 | 6 | 0 | 1 | 0 | 8 |
-| 90d | 2026-09-17 | 3 | 13 | 0 | 2 | 1 | 33 |
-| last180d | 2026-06-19 | 9 | 24 | 0 | 6 | 1 | 58 |
-| 360d | 2025-12-21 | 16 | 36 | 0 | 23 | 1 | 192 |
-| last720d | 2024-12-26 | 50 | 100 | 0 | 81 | 3 | 550 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 1 | 6 | 0 | 1 | 0 | 8 |
+| 90d | 2026-09-19 | 3 | 13 | 0 | 2 | 1 | 33 |
+| last180d | 2026-06-21 | 9 | 24 | 0 | 6 | 1 | 58 |
+| 360d | 2025-12-23 | 16 | 36 | 0 | 23 | 1 | 192 |
+| last720d | 2024-12-28 | 50 | 99 | 0 | 81 | 3 | 548 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for oterm lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:43:52Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:21:37Z._
