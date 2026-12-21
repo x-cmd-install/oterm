@@ -33,7 +33,7 @@ Total: **12,286** lines of code across **105** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.26.1` (2026-10-21)
-- **Last commit**: 2026-11-06
+- **Last commit**: 2026-12-20
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **12,286** lines of code across **105** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 157 · **Open PRs**: 0 · **Closed issues**: 156 · **Open issues**: 3 · **Commits**: 908
+- **Releases**: 89 · **Merged PRs**: 157 · **Open PRs**: 0 · **Closed issues**: 158 · **Open issues**: 1 · **Commits**: 912
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 1 | 3 | 0 | 0 | 0 | 3 |
-| 90d | 2026-09-21 | 3 | 13 | 0 | 2 | 1 | 16 |
-| last180d | 2026-06-23 | 9 | 24 | 0 | 6 | 1 | 55 |
-| 360d | 2025-12-25 | 16 | 36 | 0 | 23 | 1 | 192 |
-| last720d | 2024-12-30 | 49 | 99 | 0 | 81 | 3 | 529 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-22 | 0 | 3 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-22 | 3 | 13 | 0 | 3 | 0 | 18 |
+| last180d | 2026-06-24 | 9 | 24 | 0 | 7 | 0 | 57 |
+| 360d | 2025-12-26 | 16 | 36 | 0 | 24 | 0 | 194 |
+| last720d | 2024-12-31 | 49 | 99 | 0 | 82 | 1 | 533 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for oterm lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:43:56Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:28:37Z._
