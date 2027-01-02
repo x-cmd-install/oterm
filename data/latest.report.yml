@@ -7,7 +7,7 @@ about:
   latestVersion: "0.26.1"
   latestRelease: "0.26.1"
   latestPrerelease: "0.6.7"
-  collectedAt: 2027-01-01T07:56:02Z
+  collectedAt: 2027-01-02T07:23:20Z
 timeline:
   created: 2023-10-10
   lastCommit: 2026-12-20
@@ -28,7 +28,7 @@ language:
 totalBytes: 514126
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -36,7 +36,7 @@ recent:
     openIssue: 0
     commit: 2
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 1
     openPR: 0
@@ -44,7 +44,7 @@ recent:
     openIssue: 0
     commit: 4
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 7
     openPR: 0
@@ -52,7 +52,7 @@ recent:
     openIssue: 0
     commit: 15
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 8
     mergedPR: 22
     openPR: 0
@@ -60,7 +60,7 @@ recent:
     openIssue: 0
     commit: 53
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 16
     mergedPR: 36
     openPR: 0
@@ -68,9 +68,9 @@ recent:
     openIssue: 0
     commit: 194
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 46
-    mergedPR: 94
+    mergedPR: 92
     openPR: 0
     closedIssue: 81
     openIssue: 1
@@ -84,7 +84,7 @@ total:
   commit: 912
 ---
 path: /home/runner/.x-repo/github.com/ggozad/oterm
-collectedAt: 2027-01-01T07:56:05Z
+collectedAt: 2027-01-02T07:23:23Z
 loc:
   Python:
     code: 11751
