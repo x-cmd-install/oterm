@@ -47,12 +47,12 @@ Total: **12,286** lines of code across **105** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 4 |
-| 90d | 2026-10-03 | 2 | 7 | 0 | 2 | 0 | 15 |
-| last180d | 2026-07-05 | 8 | 22 | 0 | 6 | 0 | 53 |
-| 360d | 2026-01-06 | 16 | 36 | 0 | 24 | 0 | 194 |
-| last720d | 2025-01-11 | 46 | 94 | 0 | 81 | 1 | 514 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-11-03 | 0 | 1 | 0 | 0 | 0 | 4 |
+| 90d | 2026-10-04 | 2 | 7 | 0 | 2 | 0 | 15 |
+| last180d | 2026-07-06 | 8 | 22 | 0 | 6 | 0 | 53 |
+| 360d | 2026-01-07 | 16 | 36 | 0 | 24 | 0 | 194 |
+| last720d | 2025-01-12 | 46 | 92 | 0 | 81 | 1 | 514 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for oterm lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:56:26Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:23:45Z._
